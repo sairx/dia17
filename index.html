@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi Davi ❤️</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧸</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Parisienne&family=Quicksand:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="floaters" id="floaters" aria-hidden="true"></div>
+
+<header class="hero">
+  <svg class="bear" viewBox="0 0 220 240" role="img" aria-label="Un osito abrazando un corazón">
+    <circle cx="55" cy="55" r="26" fill="#e8b79a"/><circle cx="55" cy="55" r="14" fill="#f7d3c4"/>
+    <circle cx="165" cy="55" r="26" fill="#e8b79a"/><circle cx="165" cy="55" r="14" fill="#f7d3c4"/>
+    <ellipse cx="110" cy="175" rx="62" ry="58" fill="#efc2a6"/>
+    <circle cx="110" cy="95" r="58" fill="#efc2a6"/>
+    <ellipse cx="110" cy="112" rx="25" ry="19" fill="#fbe4d6"/>
+    <ellipse cx="110" cy="104" rx="8" ry="6" fill="#7a4a46"/>
+    <path d="M110 110v7M100 120q10 8 20 0" stroke="#7a4a46" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <circle cx="87" cy="88" r="6" fill="#5b3a38"/><circle cx="133" cy="88" r="6" fill="#5b3a38"/>
+    <circle cx="89" cy="86" r="2" fill="#fff"/><circle cx="135" cy="86" r="2" fill="#fff"/>
+    <ellipse cx="72" cy="108" rx="9" ry="6" fill="#f6a4b8" opacity=".6"/><ellipse cx="148" cy="108" rx="9" ry="6" fill="#f6a4b8" opacity=".6"/>
+    <path class="beat" d="M110 222c-34-24-50-42-50-60 0-14 11-24 24-24 11 0 21 6 26 15 5-9 15-15 26-15 13 0 24 10 24 24 0 18-16 36-50 60z" fill="#f48fb1"/>
+    <ellipse cx="70" cy="170" rx="18" ry="30" fill="#e8b79a" transform="rotate(-25 70 170)"/>
+    <ellipse cx="150" cy="170" rx="18" ry="30" fill="#e8b79a" transform="rotate(25 150 170)"/>
+  </svg>
+  <h1>Un pequeño mundo para usted, mi Davi ❤️</h1>
+  <p class="lead">Cada pequeño detalle guarda algo que mi corazón quiere decirle</p>
+  <a class="btn" href="#mundo">Descubrir mis sorpresas</a>
+</header>
+
+<main>
+  <section id="mundo" class="section reveal">
+    <h2>Toque cada detalle</h2>
+    <p class="hint">Cada flor, osito y corazón guarda un pedacito de mi cariño. 🔊 Suba el volumen.</p>
+    <div class="grid" id="grid"></div>
+  </section>
+
+  <section class="section reveal" id="regalo">
+    <h2>Un último detallito para usted</h2>
+    <button class="gift" id="gift" aria-expanded="false" aria-label="Abrir la caja de regalo">
+      <span class="lid"></span><span class="box"></span><span class="ribbon"></span>
+    </button>
+    <p class="gift-hint" id="giftHint">Presione la caja 🎁</p>
+    <blockquote class="gift-msg" id="giftMsg" hidden>
+      Si pudiera regalarle algo en este mundo, sería la oportunidad de verse a través de mis ojos, para que pudiera comprender lo increíble, hermosa y maravillosa que es usted. La admiro muchísimo, mi Davi. ❤️
+    </blockquote>
+  </section>
+</main>
+
+<footer>Hecho con mucho amor, solo para usted ❤️</footer>
+
+<div class="player" id="player" hidden role="region" aria-label="Reproductor">
+  <div class="bars" id="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></div>
+  <div class="now"><small>Reproduciendo</small><strong id="nowTitle"></strong></div>
+  <button id="pp" aria-label="Pausar">⏸</button>
+  <button id="stop" aria-label="Detener">⏹</button>
+</div>
+
+<div class="modal" id="modal" hidden role="dialog" aria-modal="true" aria-labelledby="mTitle">
+  <div class="paper"><button class="close" id="mClose" aria-label="Cerrar">✕</button>
+    <h3 id="mTitle"></h3><p id="mText"></p></div>
+</div>
+<div class="toast" id="toast" role="status"></div>
+<script src="js/script.js"></script>
+</body>
+</html>
