@@ -1,0 +1,3 @@
+Coloque aquí sus grabaciones en MP3 con estos nombres (o cambie las rutas en js/script.js):
+flor-1.mp3, flor-2.mp3, osito-1.mp3, osito-2.mp3, corazon-1.mp3, corazon-2.mp3,
+mariposa-1.mp3, mariposa-2.mp3, estrella-1.mp3, estrella-2.mp3
